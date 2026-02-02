@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Desenhos Inventor</title>
+<style>
+    body { font-family: Arial, sans-serif; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 8px; vertical-align: top; }
+    th { background-color: #f2f2f2; }
+    ul { margin: 0; padding-left: 18px; }
+    button {
+        background: none;
+        border: none;
+        color: #0066cc;
+        cursor: pointer;
+        padding: 0;
+        font-size: 14px;
+    }
+    button:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<script>
+function copiar(texto) {
+    navigator.clipboard.writeText(texto)
+        .then(() => {
+            alert("Caminho copiado para a área de transferência!");
+        })
+        .catch(err => {
+            alert("Falha ao copiar: " + err);
+        });
+}
+</script>
+</head>
+<body>
+
+<h2>Lista de Desenhos Inventor</h2>
+
+<table>
+<tr>
+    <th>DESENHO (copiar pasta)</th>
+    <th>IPT (copiar caminho)</th>
+    <th>IAM (copiar caminho)</th>
+</tr>
+
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\DIV208\\DIV208-0030\\DIV208-0030-000\\DIV208-0030-000-07')"><strong>DIV208-0030-000-07</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\DIV208\\DIV208-0030\\DIV208-0030-000\\DIV208-0030-000-07\\DIV208-0030-000-07.ipt')">DIV208-0030-000-07.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0100\\SID001-0100-000\\SID001-0100-000-01')"><strong>SID001-0100-000-01</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0100\\SID001-0100-000\\SID001-0100-000-01\\DIN 471 - 15x1.ipt')">DIN 471 - 15x1.ipt</button>
+    </li><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0100\\SID001-0100-000\\SID001-0100-000-01\\DIN 472 - 32 x 1,2.ipt')">DIN 472 - 32 x 1,2.ipt</button>
+    </li></ul></td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0100\\SID001-0100-000\\SID001-0100-000-01\\SID001-0100-000-01.iam')">SID001-0100-000-01.iam</button>
+    </li></ul></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0084\\SID001-0084-003\\SID001-0084-003-00')"><strong>SID001-0084-003-00</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0084\\SID001-0084-003\\SID001-0084-003-00\\SID001-0084-003-00 - (AÇO).ipt')">SID001-0084-003-00 - (AÇO).ipt</button>
+    </li><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0084\\SID001-0084-003\\SID001-0084-003-00\\SID001-0084-003-00 - (M.D.).ipt')">SID001-0084-003-00 - (M.D.).ipt</button>
+    </li></ul></td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0084\\SID001-0084-003\\SID001-0084-003-00\\SID001-0084-003-00.iam')">SID001-0084-003-00.iam</button>
+    </li></ul></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0062\\SID001-0062-000\\SID001-0062-000-01')"><strong>SID001-0062-000-01</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\SID001\\SID001-0062\\SID001-0062-000\\SID001-0062-000-01\\SID001-0062-000-01.ipt')">SID001-0062-000-01.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0002\\IND414-0002-001\\IND414-0002-001-00')"><strong>IND414-0002-001-00</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0002\\IND414-0002-001\\IND414-0002-001-00\\IND414-0002-001-00.ipt')">IND414-0002-001-00.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0002\\IND414-0002-000\\IND414-0002-000-01')"><strong>IND414-0002-000-01</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0002\\IND414-0002-000\\IND414-0002-000-01\\IND414-0002-000-01.ipt')">IND414-0002-000-01.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0001\\IND414-0001-001\\IND414-0001-001-00')"><strong>IND414-0001-001-00</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0001\\IND414-0001-001\\IND414-0001-001-00\\IND414-0001-001-00.ipt')">IND414-0001-001-00.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+        <tr>
+            <td>
+                
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0001\\IND414-0001-000\\IND414-0001-000-01')"><strong>IND414-0001-000-01</strong></button>
+    
+            </td>
+            <td><ul><li>
+    <button onclick="copiar('\\\\10.120.20.10\\Departamento\\R13\\DESENHOS\\CLIENTES\\IND414\\IND414-0001\\IND414-0001-000\\IND414-0001-000-01\\IND414-0001-000-01.ipt')">IND414-0001-000-01.ipt</button>
+    </li></ul></td>
+            <td><span style='color:#999'>Nenhum encontrado</span></td>
+        </tr>
+        
+</table>
+
+</body>
+</html>
